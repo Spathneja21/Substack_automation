@@ -1,0 +1,10 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Local environment variables and secrets
+.env
+
+# Email preview output
+preview_email.html
